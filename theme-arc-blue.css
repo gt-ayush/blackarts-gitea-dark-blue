@@ -1,0 +1,308 @@
+:root {
+  --is-dark-theme: true;
+  --color-primary: #3f51b5;
+  --color-primary-contrast: #ffffff;
+  --color-primary-dark-1: #5c6bc0;
+  --color-primary-dark-2: #7986cb;
+  --color-primary-dark-3: #9fa8da;
+  --color-primary-dark-4: #b39ddb;
+  --color-primary-dark-5: #c5cae9;
+  --color-primary-dark-6: #c5cae9;
+  --color-primary-dark-7: #e8eaf6;
+  --color-primary-light-1: #3f51b5;
+  --color-primary-light-2: #0090f7;
+  --color-primary-light-3: #0082e9;
+  --color-primary-light-4: #0070d6;
+  --color-primary-light-5: #0070d6;
+  --color-primary-light-6: #0041a5;
+  --color-primary-light-7: #04080c;
+  --color-primary-alpha-10: #53bffc19;
+  --color-primary-alpha-20: #53bffc33;
+  --color-primary-alpha-30: #53bffc4b;
+  --color-primary-alpha-40: #53bffc66;
+  --color-primary-alpha-50: #53bffc80;
+  --color-primary-alpha-60: #53bffc99;
+  --color-primary-alpha-70: #53bffcb3;
+  --color-primary-alpha-80: #53bffccc;
+  --color-primary-alpha-90: #53bffce1;
+  --color-primary-hover: var(--color-primary-light-2);
+  --color-primary-active: var(--color-primary-light-3);
+  --color-secondary: #858585;
+  --color-secondary-dark-1: #414b54;
+  --color-secondary-dark-2: #49545f;
+  --color-secondary-dark-3: #576471;
+  --color-secondary-dark-4: #677685;
+  --color-secondary-dark-5: #758594;
+  --color-secondary-dark-6: #8392a0;
+  --color-secondary-dark-7: #929eab;
+  --color-secondary-dark-8: #a2acb7;
+  --color-secondary-dark-9: #a9b3bd;
+  --color-secondary-dark-10: #b7bfc7;
+  --color-secondary-dark-11: #c5cbd2;
+  --color-secondary-dark-12: #cfd4da;
+  --color-secondary-dark-13: #d2d7dc;
+  --color-secondary-light-1: #707070;
+  --color-secondary-light-2: #505050;
+  --color-secondary-light-3: #1F2123;
+  --color-secondary-light-4: #171b1e;
+  --color-secondary-alpha-10: #85858519;
+  --color-secondary-alpha-20: #85858533;
+  --color-secondary-alpha-30: #8585854b;
+  --color-secondary-alpha-40: #85858566;
+  --color-secondary-alpha-50: #85858580;
+  --color-secondary-alpha-60: #85858599;
+  --color-secondary-alpha-70: #858585b3;
+  --color-secondary-alpha-80: #858585cc;
+  --color-secondary-alpha-90: #858585e1;
+  --color-secondary-button: var(--color-secondary-dark-4);
+  --color-secondary-hover: var(--color-secondary-dark-3);
+  --color-secondary-active: var(--color-secondary-dark-2);
+  /* console colors - used for actions console and console files */
+  --color-console-fg: #f7f8f9;
+  --color-console-fg-subtle: #bdc4cc;
+  --color-console-bg: #171b1e;
+  --color-console-border: #2e353b;
+  --color-console-hover-bg: #272d33;
+  --color-console-active-bg: #2e353b;
+  --color-console-menu-bg: #262b31;
+  --color-console-menu-border: #414b55;
+  /* named colors */
+  --color-red: #c23636;
+  --color-orange: #f38236;
+  --color-yellow: #b88a03;
+  --color-olive: #839311;
+  --color-green: #3b8631;
+  --color-teal: #00837c;
+  --color-blue: #347cb3;
+  --color-violet: #7b4edb;
+  --color-purple: #881bb9;
+  --color-pink: #be297d;
+  --color-brown: #94674a;
+  --color-black: #212121;
+  /* light variants - produced via Sass scale-color(color, $lightness: +10%) */
+  --color-red-light: rgb(203.6564516129, 70.5435483871, 70.5435483871);
+  --color-orange-light: rgb(244.2, 142.5, 74.1);
+  --color-yellow-light: rgb(215.7818181818, 161.8363636364, 3.5181818182);
+  --color-olive-light: rgb(158.637804878, 178.0134146341, 20.5865853659);
+  --color-green-light: rgb(69.5426229508, 157.9442622951, 57.7557377049);
+  --color-teal-light: rgb(0, 168.9, 159.8748091603);
+  --color-blue-light: rgb(60.4246753247, 138.6896103896, 198.4753246753);
+  --color-violet-light: rgb(136.2, 95.7, 222.6);
+  --color-purple-light: rgb(155.1169811321, 30.7952830189, 211.0047169811);
+  --color-pink-light: rgb(210.4324675325, 48.4675324675, 139.7766233766);
+  --color-brown-light: rgb(167.2, 116.3621621622, 83.6);
+  --color-black-light: rgb(58.4567010309, 65.5855670103, 79.8432989691);
+  /* dark 1 variants - produced via Sass scale-color(color, $lightness: -10%) */
+  --color-red-dark-1: rgb(174.6, 48.6, 48.6);
+  --color-orange-dark-1: rgb(241.3267605634, 112.5704225352, 25.9732394366);
+  --color-yellow-dark-1: rgb(165.6, 124.2, 2.7);
+  --color-olive-dark-1: rgb(117.9, 132.3, 15.3);
+  --color-green-dark-1: rgb(53.1, 120.6, 44.1);
+  --color-teal-dark-1: rgb(0, 117.9, 111.6);
+  --color-blue-dark-1: rgb(46.8, 111.6, 161.1);
+  --color-violet-dark-1: rgb(104.5943661972, 53.3197183099, 213.9802816901);
+  --color-purple-dark-1: rgb(122.4, 24.3, 166.5);
+  --color-pink-dark-1: rgb(171, 36.9, 112.5);
+  --color-brown-dark-1: rgb(133.2, 92.7, 66.6);
+  --color-black-dark-1: rgb(36.9, 41.4, 50.4);
+  /* dark 2 variants - produced via Sass scale-color(color, $lightness: -20%) */
+  --color-red-dark-2: rgb(155.2, 43.2, 43.2);
+  --color-orange-dark-2: rgb(224.214084507, 98.1633802817, 13.385915493);
+  --color-yellow-dark-2: rgb(147.2, 110.4, 2.4);
+  --color-olive-dark-2: rgb(104.8, 117.6, 13.6);
+  --color-green-dark-2: rgb(47.2, 107.2, 39.2);
+  --color-teal-dark-2: rgb(0, 104.8, 99.2);
+  --color-blue-dark-2: rgb(41.6, 99.2, 143.2);
+  --color-violet-dark-2: rgb(90.3549295775, 40.1577464789, 197.4422535211);
+  --color-purple-dark-2: rgb(108.8, 21.6, 148);
+  --color-pink-dark-2: rgb(152, 32.8, 100);
+  --color-brown-dark-2: rgb(118.4, 82.4, 59.2);
+  --color-black-dark-2: rgb(32.8, 36.8, 44.8);
+  /* ansi colors used for actions console and console files */
+  --color-ansi-black: #1e2327;
+  --color-ansi-red: #cc4848;
+  --color-ansi-green: #87ab63;
+  --color-ansi-yellow: #cc9903;
+  --color-ansi-blue: #3a8ac6;
+  --color-ansi-magenta: #d22e8b;
+  --color-ansi-cyan: #00918a;
+  --color-ansi-white: var(--color-console-fg-subtle);
+  --color-ansi-bright-black: #424851;
+  --color-ansi-bright-red: #d15a5a;
+  --color-ansi-bright-green: #93b373;
+  --color-ansi-bright-yellow: #eaaf03;
+  --color-ansi-bright-blue: #4e96cc;
+  --color-ansi-bright-magenta: #d74397;
+  --color-ansi-bright-cyan: #00b6ad;
+  --color-ansi-bright-white: var(--color-console-fg);
+  /* other colors */
+  --color-grey: #384149;
+  --color-grey-light: #818f9e;
+  --color-gold: #b1983b;
+  --color-white: #ffffff;
+  --color-diff-added-linenum-bg: #274227;
+  --color-diff-added-row-bg: #203224;
+  --color-diff-added-row-border: #314a37;
+  --color-diff-added-word-bg: #3c653c;
+  --color-diff-moved-row-bg: #818044;
+  --color-diff-moved-row-border: #bcca6f;
+  --color-diff-removed-linenum-bg: #482121;
+  --color-diff-removed-row-bg: #301e1e;
+  --color-diff-removed-row-border: #634343;
+  --color-diff-removed-word-bg: #6f3333;
+  --color-diff-inactive: #21212182d;
+  --color-error-border: #a04141;
+  --color-error-bg: #522;
+  --color-error-bg-active: #744;
+  --color-error-bg-hover: #633;
+  --color-error-text: #f9cbcb;
+  --color-success-border: #458a57;
+  --color-success-bg: #284034;
+  --color-success-text: #6cc664;
+  --color-warning-border: #bb9d00;
+  --color-warning-bg: #3a3a30;
+  --color-warning-text: #fbbd08;
+  --color-info-border: #306090;
+  --color-info-bg: #26354c;
+  --color-info-text: #38a8e8;
+  --color-red-badge: #db2828;
+  --color-red-badge-bg: #db28281a;
+  --color-red-badge-hover-bg: #db28284d;
+  --color-green-badge: #21ba45;
+  --color-green-badge-bg: #21ba451a;
+  --color-green-badge-hover-bg: #21ba454d;
+  --color-yellow-badge: #fbbd08;
+  --color-yellow-badge-bg: #fbbd081a;
+  --color-yellow-badge-hover-bg: #fbbd084d;
+  --color-orange-badge: #f2711c;
+  --color-orange-badge-bg: #f2711c1a;
+  --color-orange-badge-hover-bg: #f2711c4d;
+  --color-git: #f05133;
+  /* target-based colors */
+  --color-body: #212121;
+  --color-box-header: #0f3147;
+  --color-box-body: var(--color-menu);
+  --color-box-body-highlight: #505050;
+  --color-text-dark: #f7f8f9;
+  --color-text: #d0d5da;
+  --color-text-light: #bcc3cb;
+  --color-text-light-1: #a5afb9;
+  --color-text-light-2: #8f9ba8;
+  --color-text-light-3: #788797;
+  --color-footer: #212121;
+  --color-timeline: #343c44;
+  --color-input-text: var(--color-text-dark);
+  --color-input-background: #2a2a2a;
+  --color-input-toggle-background: #2e353c;
+  --color-input-border: var(--color-secondary);
+  --color-input-border-hover: var(--color-secondary-dark-1);
+  --color-light: #00001728;
+  --color-light-mimic-enabled: rgba(0, 0, 0, calc(40 / 255 * 222 / 255 / var(--opacity-disabled)));
+  --color-light-border: #e8eaf628;
+  --color-hover: var(--color-menu);
+  --color-active: #e8eaf624;
+  --color-menu: #2a2a2a;
+  --color-card: #2a2a2a;
+  --color-markup-table-row: #e8eaf60f;
+  --color-markup-code-block: #e8eaf612;
+  --color-markup-code-inline: #e8eaf628;
+  --color-button: #212121;
+  --color-code-bg: #111;
+  --color-shadow: #00001758;
+  --color-secondary-bg: #303030;
+  --color-expand-button: #2f363d;
+  --color-placeholder-text: var(--color-text-light-3);
+  --color-editor-line-highlight: var(--color-primary-light-5);
+  --color-project-board-bg: var(--color-secondary-light-2);
+  --color-caret: var(--color-text);
+  /* should ideally be --color-text-dark, see #15651 */
+  --color-reaction-bg: #e8eaf612;
+  --color-reaction-hover-bg: var(--color-primary-light-4);
+  --color-reaction-active-bg: var(--color-primary-light-5);
+  --color-tooltip-text: var(--color-text);
+  --color-tooltip-bg: #315875;
+  --color-nav-bg: #303030;
+  --color-nav-hover-bg: var(--color-secondary-light-3);
+  --color-nav-text: var(--color-text);
+  --color-secondary-nav-bg: #0c1a28;
+  --color-label-text: var(--color-text);
+  --color-label-bg: #8585854b;
+  --color-label-hover-bg: #999999a0;
+  --color-label-active-bg: #b8b8b8ff;
+  --color-accent: var(--color-primary-light-1);
+  --color-small-accent: var(--color-primary-light-5);
+  --color-highlight-fg: #87651e;
+  --color-highlight-bg: #352c1c;
+  --color-overlay-backdrop: #080808c0;
+  accent-color: var(--color-accent);
+  color-scheme: dark;
+}
+
+/* invert emojis that are hard to read otherwise */
+.emoji[aria-label="check mark"],
+.emoji[aria-label="currency exchange"],
+.emoji[aria-label="TOP arrow"],
+.emoji[aria-label="END arrow"],
+.emoji[aria-label="ON! arrow"],
+.emoji[aria-label="SOON arrow"],
+.emoji[aria-label="heavy dollar sign"],
+.emoji[aria-label=copyright],
+.emoji[aria-label=registered],
+.emoji[aria-label="trade mark"],
+.emoji[aria-label=multiply],
+.emoji[aria-label=plus],
+.emoji[aria-label=minus],
+.emoji[aria-label=divide],
+.emoji[aria-label="curly loop"],
+.emoji[aria-label="double curly loop"],
+.emoji[aria-label="wavy dash"],
+.emoji[aria-label="paw prints"],
+.emoji[aria-label="musical note"],
+.emoji[aria-label="musical notes"] {
+  filter: invert(100%) hue-rotate(180deg);
+}
+
+.menu {
+  --color-hover: var(--color-nav-hover-bg);
+}
+
+.text.primary {
+  color: var(--color-primary-dark-1) !important;
+}
+
+nav#navbar {
+  border-bottom: 5px #303f9f solid;
+}
+
+.secondary-nav {
+  --color-button: #2a2a2a;
+  --color-hover: #212121;
+}
+
+.clone-panel .button {
+  --color-primary: var(--color-box-header);
+  --color-primary-hover: #23455f;
+  --color-primary-contrast: var(--color-text);
+}
+
+.ui.attached.header {
+  --color-light-border: #e8f3ff55;
+  --color-secondary-dark-2: #e8f3ff60;
+}
+
+.ui.attached.segment {
+  --color-input-background: #212121;
+}
+
+.ui.table > tbody {
+  background-color: #212121;
+}
+
+.repository #commits-table.ui.basic.striped.table tbody tr:nth-child(2n),
+.ui.basic.striped.table > tbody > tr:nth-child(2n),
+.ui.striped.table > tr:nth-child(2n),
+.ui.striped.table > tbody > tr:nth-child(2n) {
+  background-color: #303030 !important;
+}
+
+/*# sourceMappingURL=theme-arc-blue.css.map */
